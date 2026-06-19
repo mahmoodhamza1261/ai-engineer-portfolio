@@ -10,11 +10,11 @@ export const profile = {
   tagline:
     "Building production AI systems — multi-agent platforms, RAG pipelines, and computer vision at enterprise scale.",
   summary:
-    "Results-driven AI Engineer with 4+ years of experience designing and deploying scalable AI systems across machine learning, computer vision, and large language models. Proven track record building multi-agent systems, real-time RAG pipelines, and intelligent automation that translate into measurable business outcomes — from 70% latency reductions to 10,000+ daily production queries.",
+    "Results-driven AI Engineer with 2+ years of experience designing and deploying scalable AI systems across machine learning, computer vision, and large language models. Proven track record building multi-agent systems, real-time RAG pipelines, and intelligent automation that translate into measurable business outcomes — from 70% latency reductions to 10,000+ daily production queries.",
 };
 
 export const stats = [
-  { label: "Years of experience", value: "4+" },
+  { label: "Years of experience", value: "2+" },
   { label: "Enterprise clients served", value: "100+" },
   { label: "Daily production queries", value: "10K+" },
   { label: "Indexed document chunks", value: "500K+" },
@@ -45,18 +45,18 @@ export const experience = [
       "Digital Library Digitization System: fine-tuned YOLOv11x for book spine detection on densely packed shelves, applied PaddleOCR on rotated spine text, and a custom SpaCy NER schema to extract bibliographic metadata — with a spine-to-record mapping layer enabling a fully traceable, queryable digital catalog.",
     ],
   },
-  {
-    company: "Devnex",
-    role: "AI Engineer",
-    location: "Islamabad, Pakistan",
-    period: "Jun 2024 — Present",
-    highlights: [
-      "Designed predictive modeling pipelines on large-scale datasets using XGBoost, Random Forest, and LightGBM alongside deep learning architectures, benchmarking across F1, AUC-ROC, precision-recall, and RMSE.",
-      "Architected scalable preprocessing and big-data pipelines (PyTorch, TensorFlow, Scikit-learn) handling missing values, class imbalance (SMOTE), feature scaling, and dimensionality reduction.",
-      "Developed end-to-end OCR + NLP pipelines turning unstructured input into clean, analytics-ready datasets, deployed across multiple client-facing production environments.",
-      "Delivered concurrent client AI solutions under tight deadlines across the full lifecycle — prototyping, PoC validation, QA, and production deployment.",
-    ],
-  },
+  // {
+  //   company: "Devnex",
+  //   role: "AI Engineer",
+  //   location: "Islamabad, Pakistan",
+  //   period: "Jun 2024 — Present",
+  //   highlights: [
+  //     "Designed predictive modeling pipelines on large-scale datasets using XGBoost, Random Forest, and LightGBM alongside deep learning architectures, benchmarking across F1, AUC-ROC, precision-recall, and RMSE.",
+  //     "Architected scalable preprocessing and big-data pipelines (PyTorch, TensorFlow, Scikit-learn) handling missing values, class imbalance (SMOTE), feature scaling, and dimensionality reduction.",
+  //     "Developed end-to-end OCR + NLP pipelines turning unstructured input into clean, analytics-ready datasets, deployed across multiple client-facing production environments.",
+  //     "Delivered concurrent client AI solutions under tight deadlines across the full lifecycle — prototyping, PoC validation, QA, and production deployment.",
+  //   ],
+  // },
 ];
 
 export const projects = [
