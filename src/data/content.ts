@@ -86,6 +86,27 @@ export const projects = [
   },
 ];
 
+export const publications = [
+  {
+    title: "Agentic AI: A Survey of Architectures, Memory, Planning, and Real-World Applications",
+    type: "Preprint / Survey Paper",
+    venue: "Zenodo",
+    date: "July 2026",
+    doi: "10.5281/zenodo.21237699",
+    link: "https://doi.org/10.5281/zenodo.21237699",
+    description:
+      "A comprehensive survey tracing the shift from single-purpose models to autonomous, tool-using agents — covering agent architectures, memory systems, and planning strategies (ReAct, chain-of-thought, reflective loops) alongside deployment patterns in software engineering, healthcare, and scientific research. Synthesizes recurring failure modes observed in production agentic systems — hallucination under long-horizon tasks, security exposure from unconstrained tool access, and the operational cost of scaling multi-agent coordination — and outlines open problems for teams shipping agents in production.",
+    tags: [
+      "Agentic AI",
+      "Large Language Models",
+      "ReAct",
+      "Retrieval-Augmented Generation",
+      "Multi-Agent Systems",
+      "Chain-of-Thought Reasoning",
+    ],
+  },
+];
+
 export const skills = [
   {
     category: "AI / ML & LLMs",

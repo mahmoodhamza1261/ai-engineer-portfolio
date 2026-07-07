@@ -5,7 +5,7 @@ export default function Credentials() {
   return (
     <section id="credentials" className="py-20 sm:py-28">
       <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="05" title="Education & Certifications" />
+        <SectionHeading index="06" title="Education & Certifications" />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-3">
           <div className="rounded-2xl border border-border bg-surface p-6">

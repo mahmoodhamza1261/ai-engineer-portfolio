@@ -5,7 +5,7 @@ export default function Skills() {
   return (
     <section id="skills" className="py-20 sm:py-28">
       <div className="mx-auto max-w-5xl px-6">
-        <SectionHeading index="04" title="Skills & Tools" />
+        <SectionHeading index="05" title="Skills & Tools" />
 
         <div className="mt-12 grid gap-6 sm:grid-cols-2">
           {skills.map((group) => (
