@@ -25,7 +25,7 @@ export const experience = [
     company: "Mwan",
     role: "AI Engineer",
     location: "Islamabad, Pakistan",
-    period: "May 2025 — Apr 2026",
+    period: "May 2025 — May 2026",
     highlights: [
       "Architected and deployed production-grade multi-agent AI systems on the Eliza OS framework, engineering 5 persona-driven agents per client — including a Devil's Advocate and Inquisitive Analyst — grounded in company-specific RAG pipelines, handling 1,000+ autonomous interactions per workflow cycle with a 40% increase in engagement efficiency.",
       "Designed and delivered a multi-tenant RAG chatbot platform serving 100+ enterprise clients with strict tenant-level data isolation, using Weaviate with namespace-scoped semantic search and OpenAI embeddings. Built an async ingestion pipeline via RabbitMQ, cutting upload-to-searchable latency by 70% and supporting 10,000+ daily queries with sub-second response times and zero cross-tenant leakage.",
@@ -35,26 +35,16 @@ export const experience = [
     ],
   },
   {
-    company: "Vision X",
-    role: "AI Engineer",
-    location: "Islamabad, Pakistan",
-    period: "Dec 2024 — Apr 2025",
-    highlights: [
-      "Worked on real-time, large-scale computer vision and NLP pipelines using YOLOv11x, RT-DETR, PaddleOCR, Google Vision Transformer, and SpaCy NER across multiple production deployments.",
-      "Retail Product Detection System: custom-trained YOLOv11x on 1M+ images across 250+ product classes, optimizing anchor boxes, IoU thresholds, NMS, and augmentation to maximize mAP. Applied PaddleOCR (92% accuracy) and a fine-tuned SpaCy NER model to extract structured attributes (brand, quantity, expiry, category).",
-      "Digital Library Digitization System: fine-tuned YOLOv11x for book spine detection on densely packed shelves, applied PaddleOCR on rotated spine text, and a custom SpaCy NER schema to extract bibliographic metadata — with a spine-to-record mapping layer enabling a fully traceable, queryable digital catalog.",
-    ],
-  },
-  {
     company: "Devnex",
     role: "AI Engineer",
     location: "Islamabad, Pakistan",
-    period: "Jun 2024 — Present",
+    period: "Jan 2023 — Apr 2025",
     highlights: [
-      "Designed predictive modeling pipelines on large-scale datasets using XGBoost, Random Forest, and LightGBM alongside deep learning architectures, benchmarking across F1, AUC-ROC, precision-recall, and RMSE.",
-      "Architected scalable preprocessing and big-data pipelines (PyTorch, TensorFlow, Scikit-learn) handling missing values, class imbalance (SMOTE), feature scaling, and dimensionality reduction.",
-      "Developed end-to-end OCR + NLP pipelines turning unstructured input into clean, analytics-ready datasets, deployed across multiple client-facing production environments.",
-      "Delivered concurrent client AI solutions under tight deadlines across the full lifecycle — prototyping, PoC validation, QA, and production deployment.",
+      "Worked on real-time, large-scale AI/ML systems involving advanced computer vision and NLP pipelines, gaining deep hands-on experience with YOLOv11x, RT-DETR, PaddleOCR, Google Vision Transformer, and SpaCy NER across multiple production deployments.",
+      "Retail Product Detection System: custom-trained YOLOv11x on 1M+ images across 250+ product classes, optimizing anchor boxes, IoU thresholds, NMS, and augmentation to maximize mAP across varying resolutions and lighting. Applied PaddleOCR (92% accuracy) with adaptive thresholding and contour-based crop alignment, then a fine-tuned SpaCy NER model to classify product attributes — brand, quantity, expiry, category — into structured, queryable data.",
+      "Digital Library Digitization System: designed and fine-tuned YOLOv11x for book spine detection across densely packed library shelf images, producing exact book counts per shelf. Applied PaddleOCR on rotated, low-contrast spine text and a custom SpaCy NER bibliographic schema (title, author, volume, edition, publisher), with a spine-to-record mapping layer linking each entity back to its source bounding box for a fully traceable digital catalog.",
+      "Developed and deployed a deep learning-based potato disease classification system using TensorFlow and CNNs, achieving 90% classification accuracy — built a FastAPI inference service and containerized the full stack with Docker for scalable deployment.",
+      "Fine-tuned the DeepSeek-R1 8B reasoning model using LoRA, training only 41 million parameters (~0.51% of total) on the FreedomIntelligence medical reasoning dataset, enhancing domain-specific reasoning for medical NLP tasks while significantly reducing training cost.",
     ],
   },
 ];
@@ -88,7 +78,7 @@ export const projects = [
 
 export const publications = [
   {
-    title: "Agentic AI: A Survey of Architectures, Memory, Planning, and Real-World Applications",
+    title: "Agentic AI: A Survey of Architectures, Memory, Planning, and Real-World Application",
     type: "Preprint / Survey Paper",
     venue: "Zenodo",
     date: "July 2026",
@@ -135,6 +125,7 @@ export const skills = [
       "Image Segmentation",
       "OCR (PaddleOCR, Google Vision)",
       "Vision Transformers (ViT)",
+      "OpenCV",
       "Named Entity Recognition (NER)",
       "Text Classification",
       "Information Extraction",
@@ -163,6 +154,11 @@ export const skills = [
       "Scikit-learn",
       "HuggingFace Transformers",
       "LangChain",
+      "LangGraph",
+      "CrewAI",
+      "n8n",
+      "Make.com",
+      "Zapier",
       "OpenAI API",
       "Eliza OS",
       "FastAPI",
