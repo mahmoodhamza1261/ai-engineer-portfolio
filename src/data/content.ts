@@ -22,10 +22,10 @@ export const stats = [
 
 export const experience = [
   {
-    company: "Mwan",
+    company: "Devnex",
     role: "AI Engineer",
     location: "Islamabad, Pakistan",
-    period: "May 2025 — May 2026",
+    period: "May 2025 — Present",
     highlights: [
       "Architected and deployed production-grade multi-agent AI systems on the Eliza OS framework, engineering 5 persona-driven agents per client — including a Devil's Advocate and Inquisitive Analyst — grounded in company-specific RAG pipelines, handling 1,000+ autonomous interactions per workflow cycle with a 40% increase in engagement efficiency.",
       "Designed and delivered a multi-tenant RAG chatbot platform serving 100+ enterprise clients with strict tenant-level data isolation, using Weaviate with namespace-scoped semantic search and OpenAI embeddings. Built an async ingestion pipeline via RabbitMQ, cutting upload-to-searchable latency by 70% and supporting 10,000+ daily queries with sub-second response times and zero cross-tenant leakage.",
@@ -35,7 +35,7 @@ export const experience = [
     ],
   },
   {
-    company: "Devnex",
+    company: "Mwan",
     role: "AI Engineer",
     location: "Islamabad, Pakistan",
     period: "Jan 2023 — Apr 2025",
